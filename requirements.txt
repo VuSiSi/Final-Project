@@ -1,0 +1,22 @@
+# Standard Libraries
+numpy
+pandas
+matplotlib
+seaborn
+
+# Dataset download
+kagglehub
+
+# Excel support
+openpyxl
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+shap
+
+# Notebook
+jupyter
+ipykernel
